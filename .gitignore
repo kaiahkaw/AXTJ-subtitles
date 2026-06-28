@@ -1,0 +1,24 @@
+# Video/audio source files (too large for git)
+videos/
+*.mp3
+*.webm
+*.m4a
+*.mp4
+*.wav
+*.flac
+*.ogg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Media symlinks or downloads
+*.tmp
