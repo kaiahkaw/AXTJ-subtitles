@@ -1,0 +1,82 @@
+# ============================================================
+# 洪伟翔视频转写 · 知识库
+# Auto-generated from manual corrections. Updated on merge.
+# ============================================================
+version: 1
+last_updated: "2026-06-28"
+
+# === 人名（正确→常见错误）===
+person_names:
+  "陆兆福":
+    aliases: ["陆赵府", "路兆福", "卢兆福", "陆赵福"]
+    description: "行动党秘书长/交通部长"
+  "洪伟翔":
+    aliases: ["洪伟祥", "洪伟强"]
+    description: "律师/YouTuber"
+  "倪可敏":
+    aliases: ["尼克敏", "倪可民"]
+    description: "行动党副主席/房屋部长"
+  "阿末扎希":
+    aliases: ["扎希", "阿末扎希", "阿末查希"]
+    description: "巫统主席/副首相"
+  "林冠英":
+    aliases: ["林冠英", "林冠音"]
+    description: "行动党主席"
+  "安华":
+    aliases: ["安华", "安哇", "安瓦"]
+    description: "首相"
+  "凯里":
+    aliases: ["凯里", "凯利", "Khairy"]
+    description: "前卫生部长"
+  "拉菲兹":
+    aliases: ["拉菲兹", "拉菲斯", "Rafizi"]
+    description: "前经济部长"
+  "李凯业":
+    aliases: ["李凯业", "李凯叶"]
+    description: "洪伟翔代表律师"
+  "张念群":
+    aliases: ["张念群", "张念羣"]
+    description: "行动党宣传秘书/通讯部副部长"
+  "郭素沁":
+    aliases: ["郭素沁", "郭素心"]
+    description: "行动党资深议员"
+  "艾科马":
+    aliases: ["艾科马", "艾科玛", "Akmal"]
+    description: "巫青团长"
+  "陆庭谕":
+    aliases: ["陆庭谕", "陆庭瑜"]
+    description: "行动党前领袖/陆兆福之父"
+
+# === 法律/政治术语 ===
+legal_terms:
+  "114A": "114A条文（诽谤相关）"
+  "S114A": "诽谤法令第114A条文"
+  "Bersama": "团结党（由MUDA前成员等组成）"
+  "Pakatan": "希望联盟（希盟）"
+  "BN": "国阵（Barisan Nasional）"
+  "PN": "国盟（Perikatan Nasional）"
+  "Mahkamah": "法庭"
+  "Timbalan": "副..."
+  "Peguam": "律师"
+  "Keadilan": "公正党（PKR）"
+  "DAP": "行动党（Democratic Action Party）"
+  "UMNO": "巫统"
+  "Menteri Besar": "州务大臣"
+  "Yang di-Pertua": "主席/议长"
+
+# === 常见短语/表述习惯 ===
+common_phrases:
+  - "红线没变，变的是画线的人"
+  - "从街头抗辩到庭上控诉"
+  - "Bersatu 和 Bersama 不是同一回事"
+
+# === 地名/机构名 ===
+place_names:
+  "布城": "Putrajaya（行政首都）"
+  "吉隆坡": "Kuala Lumpur"
+  "沙巴": "Sabah"
+  "砂拉越": "Sarawak"
+  "槟城": "Penang"
+  "柔佛": "Johor"
+  "国会": "Parliament"
+  "司法宫": "Palace of Justice（布城）"

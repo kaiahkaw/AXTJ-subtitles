@@ -1,0 +1,53 @@
+# Auto-learn from merge: When a transcript PR is merged to master,
+# extract corrections and update the knowledge base.
+name: Learn from Merge
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [master]
+    paths:
+      - 'transcripts/*_cleaned.txt'
+      - 'transcripts/*_fulltext.txt'
+
+jobs:
+  learn:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Extract prefix from PR title
+        id: prefix
+        run: |
+          PR_TITLE="${{ github.event.pull_request.title }}"
+          echo "PR title: $PR_TITLE"
+          # Extract the prefix (e.g. "ep050" from "[TRANSCRIBE] ep050 - ...")
+          PREFIX=$(echo "$PR_TITLE" | grep -oP '(?<=\[TRANSCRIBE\] )ep?\w+' || echo "")
+          if [ -z "$PREFIX" ]; then
+            PREFIX=$(echo "$PR_TITLE" | grep -oP '(?<=transcript/)\w+' || echo "")
+          fi
+          echo "prefix=$PREFIX" >> $GITHUB_OUTPUT
+      
+      - name: Run learn_from_merge
+        if: steps.prefix.outputs.prefix != ''
+        run: |
+          python scripts/learn_from_merge.py "${{ steps.prefix.outputs.prefix }}"
+          
+          # If knowledge_base changed, commit and push
+          if git diff --name-only | grep -q "scripts/knowledge_base.yaml"; then
+            git config user.name "Hermes Auto-Learn"
+            git config user.email "hermes@nousresearch.com"
+            git add scripts/knowledge_base.yaml
+            git commit -m "auto-learn: corrections from ${{ steps.prefix.outputs.prefix }}"
+            git push
+          fi
