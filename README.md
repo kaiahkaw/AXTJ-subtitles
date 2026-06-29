@@ -1,8 +1,12 @@
-# 洪伟翔 vs 陆兆福 — 言论转变分析项目
+# 🚫 洪伟翔 vs 陆兆福 — 言论转变分析项目（已归档）
 
-**项目路径:** `~/projects/hong-loke-analysis/`
+**原始路径:** `~/projects/hong-loke-analysis/`
+**归档位置:** `kaiahkaw/AXTJ-subtitles`
 
-## 项目目的
+> ⚠️ **本项目已于 2026-06-29 正式停止。** 所有自动转录、监控 cron job 已删除。
+> 源代码已迁移至 [`kaiahkaw/AXTJ-subtitles`](https://github.com/kaiahkaw/AXTJ-subtitles) 仓库。
+
+## 项目目的（存档参考）
 
 追踪记录洪伟翔（Ang Woei Shang）对陆兆福（Loke Siew Fook）的言论转变：
 - 2023年：平衡批评，给予"70分"评价
